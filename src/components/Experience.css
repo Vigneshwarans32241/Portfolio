@@ -1,0 +1,165 @@
+/* Experience.css */
+.experience {
+  position: relative;
+  padding: 100px 0;
+}
+
+.experience__timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 60px auto 0;
+  padding: 0 20px;
+}
+
+/* The vertical line */
+.experience__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px; /* Mobile first: left side */
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-primary), var(--color-accent));
+  box-shadow: 0 0 10px var(--color-primary), 0 0 20px var(--color-accent);
+  z-index: 1;
+}
+
+.experience__item {
+  position: relative;
+  margin-bottom: 40px;
+  padding-left: 50px;
+  width: 100%;
+}
+
+.experience__item:last-child {
+  margin-bottom: 0;
+}
+
+.experience__dot {
+  position: absolute;
+  top: 20px;
+  left: 14px; /* Centered on the 2px line (20px + 1px - 7px) */
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-bg-primary);
+  border: 2px solid var(--color-primary);
+  box-shadow: var(--glow-primary);
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.experience__item:hover .experience__dot {
+  background: var(--color-primary);
+  transform: scale(1.2);
+}
+
+.experience__card {
+  padding: 30px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.experience__card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-border-hover);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), var(--glow-primary);
+}
+
+.experience__card-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 15px;
+}
+
+.experience__company {
+  font-family: var(--font-accent);
+  font-size: 1.5rem;
+  color: var(--color-text-primary);
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.experience__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.experience__meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.experience__role {
+  color: var(--color-primary);
+}
+
+.experience__highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.experience__highlight {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  color: var(--color-text-secondary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+.experience__highlight:last-child {
+  margin-bottom: 0;
+}
+
+.experience__highlight::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: var(--glow-primary);
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+  .experience__line {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .experience__item {
+    width: 50%;
+    padding-left: 0;
+  }
+
+  .experience__item--left {
+    left: 0;
+    padding-right: 40px;
+  }
+
+  .experience__item--right {
+    left: 50%;
+    padding-left: 40px;
+  }
+
+  .experience__dot {
+    left: auto;
+  }
+
+  .experience__item--left .experience__dot {
+    right: -7px;
+  }
+
+  .experience__item--right .experience__dot {
+    left: -7px;
+  }
+}
