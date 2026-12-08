@@ -107,9 +107,12 @@ export const achievements = [
   { title: "OWASP National CTF", rank: "1st", detail: "Winner (1/200+)", highlight: true },
   { title: "NYX CTF – KCG College", rank: "1st", detail: "First Place", highlight: true },
   { title: "WICYS October CTF", rank: "1st", detail: "First Place", highlight: true },
+  { title: "ExploitX 2026 – CIT", rank: "2nd", detail: "Second Place" },
+  { title: "CyberQuest 2026 – VIT", rank: "2nd", detail: "Second Place" },
   { title: "Spirex CTF – Jerusalem College", rank: "2nd", detail: "Second Place" },
   { title: "Obscura CTF – Sathyabama Univ.", rank: "2nd", detail: "Second Place" },
   { title: "ZeroDay CTF", rank: "2nd", detail: "Second Place" },
+  { title: "DOOM CTF 2026 – Jerusalem College", rank: "3rd", detail: "Third Place" },
   { title: "Sairam Cocoenz CTF", rank: "3rd", detail: "Third Place" },
   { title: "Hacksync Coding Competition", rank: "Top 15", detail: "Top 15 Finish" },
 ];
