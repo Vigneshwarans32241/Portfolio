@@ -95,11 +95,36 @@ export const projects = [
 ];
 
 export const certifications = [
-  { name: "Microsoft SC-900", badge: "Certified", image: "./certs/microsoft.svg" },
-  { name: "Oracle Certified Foundations Associate", badge: "Certified", image: "./certs/oracle.svg" },
-  { name: "NPTEL – Demystifying Networks", badge: "Silver", image: "./certs/nptel.svg" },
-  { name: "NPTEL – Python for Data Science", badge: "Silver", image: "./certs/nptel.svg" },
-  { name: "NPTEL – C Programming", badge: "Silver", image: "./certs/nptel.svg" },
+  {
+    name: "Microsoft SC-900",
+    badge: "Certified",
+    image: "./certs/microsoft.svg",
+    url: "https://learn.microsoft.com/api/credentials/share/en-us/VigneshwaranS-1531/E4695F8B0216930A?sharingId=E3439A31F2C5BE3D",
+  },
+  {
+    name: "Oracle Certified Foundations Associate",
+    badge: "Certified",
+    image: "./certs/oracle.svg",
+    url: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=57963956785907f14a9b82c6ac80c91421fccf19c581f5c5273d97c6c8ad9dca",
+  },
+  {
+    name: "NPTEL – Demystifying Networks",
+    badge: "Silver",
+    image: "./certs/nptel.svg",
+    url: "https://beta.nptel.ac.in/verify/NOC-4NCS-N2GM-7PEBV",
+  },
+  {
+    name: "NPTEL – Python for Data Science",
+    badge: "Silver",
+    image: "./certs/nptel.svg",
+    url: "https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs60/Course/NPTEL25CS60S14330130601411260.pdf",
+  },
+  {
+    name: "NPTEL – C Programming",
+    badge: "Silver",
+    image: "./certs/nptel.svg",
+    url: "https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs119/Course/NPTEL25CS119S53330891209154617.pdf",
+  },
 ];
 
 export const achievements = [

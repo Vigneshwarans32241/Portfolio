@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { FaExternalLinkAlt } from 'react-icons/fa';
 import { certifications } from '../data/resumeData';
 import './Certifications.css';
 
@@ -36,8 +37,11 @@ const Certifications = () => {
           {certifications.map((cert, i) => {
             const meta = badgeMeta[cert.badge] || badgeMeta.Certified;
             return (
-              <motion.div
+              <motion.a
                 key={i}
+                href={cert.url}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="certifications__card glass-card"
                 style={{ '--cert-color': meta.color, '--cert-glow': meta.glow }}
                 initial={{ opacity: 0, y: 20 }}
@@ -50,12 +54,13 @@ const Certifications = () => {
                   <div className="certifications__logo-box">
                     <img src={cert.image} alt={cert.name} className="certifications__logo" loading="lazy" />
                   </div>
-                  <div>
+                  <div className="certifications__info">
                     <h4 className="certifications__name">{cert.name}</h4>
                     <span className="certifications__badge" style={{ color: meta.color }}>{cert.badge}</span>
                   </div>
+                  <FaExternalLinkAlt size={12} className="certifications__link-icon" aria-hidden="true" />
                 </div>
-              </motion.div>
+              </motion.a>
             );
           })}
         </div>

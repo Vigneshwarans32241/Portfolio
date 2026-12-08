@@ -23,6 +23,7 @@
   overflow: hidden;
   transition: all 0.3s ease;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .certifications__card:hover {
@@ -46,6 +47,24 @@
   align-items: center;
   gap: 1.25rem;
   margin-left: 0.5rem;
+  width: 100%;
+}
+
+.certifications__info {
+  flex: 1;
+}
+
+.certifications__link-icon {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+  opacity: 0.5;
+  transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+}
+
+.certifications__card:hover .certifications__link-icon {
+  color: var(--color-primary);
+  opacity: 1;
+  transform: translate(2px, -2px);
 }
 
 .certifications__logo-box {
