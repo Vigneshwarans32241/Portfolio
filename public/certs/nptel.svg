@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M32 6 L54 14 V30 C54 44.5 44.5 54.5 32 59 C19.5 54.5 10 44.5 10 30 V14 L32 6 Z" fill="rgba(0, 255, 136, 0.1)" stroke="#00FF88" stroke-width="3" stroke-linejoin="round" />
+  <path d="M22 25 L32 19 L42 25 L32 31 Z" fill="#00FF88" />
+  <path d="M25 28 V35 C25 37 28.5 39 32 39 C35.5 39 39 37 39 35 V28" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" />
+  <text x="32" y="50" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#f5f5f7" letter-spacing="0.8">NPTEL</text>
+</svg>

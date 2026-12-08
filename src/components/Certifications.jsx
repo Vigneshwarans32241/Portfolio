@@ -1,12 +1,11 @@
 import { motion } from 'framer-motion';
-import { FaMedal, FaStar, FaCheckCircle } from 'react-icons/fa';
 import { certifications } from '../data/resumeData';
 import './Certifications.css';
 
 const badgeMeta = {
-  Silver: { icon: FaMedal, color: 'var(--color-primary)', glow: 'var(--glow-primary)' },
-  Elite: { icon: FaStar, color: 'var(--color-primary)', glow: 'var(--glow-primary)' },
-  Certified: { icon: FaCheckCircle, color: 'var(--color-text-secondary)', glow: 'var(--glow-primary)' },
+  Silver: { color: 'var(--color-primary)', glow: 'var(--glow-primary)' },
+  Elite: { color: 'var(--color-primary)', glow: 'var(--glow-primary)' },
+  Certified: { color: 'var(--color-text-secondary)', glow: 'var(--glow-primary)' },
 };
 
 const Certifications = () => {
@@ -36,7 +35,6 @@ const Certifications = () => {
         <div className="certifications__grid">
           {certifications.map((cert, i) => {
             const meta = badgeMeta[cert.badge] || badgeMeta.Certified;
-            const Icon = meta.icon;
             return (
               <motion.div
                 key={i}
@@ -49,7 +47,9 @@ const Certifications = () => {
               >
                 <div className="certifications__accent" />
                 <div className="certifications__content">
-                  <Icon size={22} style={{ color: meta.color, flexShrink: 0 }} />
+                  <div className="certifications__logo-box">
+                    <img src={cert.image} alt={cert.name} className="certifications__logo" loading="lazy" />
+                  </div>
                   <div>
                     <h4 className="certifications__name">{cert.name}</h4>
                     <span className="certifications__badge" style={{ color: meta.color }}>{cert.badge}</span>

@@ -95,11 +95,11 @@ export const projects = [
 ];
 
 export const certifications = [
-  { name: "Microsoft SC-900", badge: "Certified" },
-  { name: "Oracle Certified Foundations Associate", badge: "Certified" },
-  { name: "NPTEL – Demystifying Networks", badge: "Silver" },
-  { name: "NPTEL – Python for Data Science", badge: "Silver" },
-  { name: "NPTEL – C Programming", badge: "Silver" },
+  { name: "Microsoft SC-900", badge: "Certified", image: "./certs/microsoft.svg" },
+  { name: "Oracle Certified Foundations Associate", badge: "Certified", image: "./certs/oracle.svg" },
+  { name: "NPTEL – Demystifying Networks", badge: "Silver", image: "./certs/nptel.svg" },
+  { name: "NPTEL – Python for Data Science", badge: "Silver", image: "./certs/nptel.svg" },
+  { name: "NPTEL – C Programming", badge: "Silver", image: "./certs/nptel.svg" },
 ];
 
 export const achievements = [
