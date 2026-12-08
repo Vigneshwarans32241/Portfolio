@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaEnvelope, FaHeart } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import { personalInfo } from '../data/resumeData';
 import './Footer.css';
 
@@ -17,13 +17,6 @@ const Footer = () => {
             <FaEnvelope size={20} />
           </a>
         </div>
-        <p className="footer__text">
-          Designed & Built with <FaHeart className="footer__heart" size={14} /> by{' '}
-          <span className="footer__name">Vigneshwaran S</span>
-        </p>
-        <p className="footer__copyright">
-          © {new Date().getFullYear()} All rights reserved.
-        </p>
       </div>
     </footer>
   );
