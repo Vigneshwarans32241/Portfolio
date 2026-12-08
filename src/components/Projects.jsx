@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
-import { FaShieldAlt, FaEye, FaNetworkWired } from 'react-icons/fa';
+import { FaShieldAlt, FaRobot, FaNetworkWired } from 'react-icons/fa';
 import PixelCard from './ui/PixelCard';
 import { projects } from '../data/resumeData';
 import './Projects.css';
 
 const iconMap = {
   shield: FaShieldAlt,
-  eye: FaEye,
+  robot: FaRobot,
   network: FaNetworkWired,
 };
 
@@ -39,7 +39,7 @@ const Projects = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            Security tools and ML-powered detection systems
+            Security tools, AI platforms, and quantum-inspired threat detection
           </motion.p>
         </div>
 

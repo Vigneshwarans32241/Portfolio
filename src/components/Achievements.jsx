@@ -1,14 +1,16 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaTrophy, FaMedal, FaAward, FaFlag, FaGamepad, FaPlus, FaCamera, FaTimes, FaTrash, FaEdit, FaImage, FaLock, FaUndo, FaArrowUp, FaArrowDown } from 'react-icons/fa';
+import { FaTrophy, FaMedal, FaAward, FaFlag, FaShieldAlt, FaGamepad, FaPlus, FaCamera, FaTimes, FaTrash, FaEdit, FaImage, FaLock, FaUndo, FaArrowUp, FaArrowDown } from 'react-icons/fa';
 import { achievements as defaultAchievements, ctfParticipations, otherActivities } from '../data/resumeData';
 import './Achievements.css';
 
 const rankMeta = {
+  'Hall of Fame': { icon: FaShieldAlt, color: 'var(--color-primary)', bg: 'rgba(0, 255, 136, 0.1)' },
   '1st': { icon: FaTrophy, color: 'var(--color-primary)', bg: 'rgba(0, 255, 136, 0.08)' },
   '2nd': { icon: FaMedal, color: 'var(--color-text-primary)', bg: 'rgba(255, 255, 255, 0.05)' },
   '3rd': { icon: FaAward, color: 'var(--color-text-secondary)', bg: 'rgba(255, 255, 255, 0.03)' },
   'Top 10': { icon: FaFlag, color: 'var(--color-primary)', bg: 'rgba(0, 255, 136, 0.06)' },
+  'Top 15': { icon: FaFlag, color: 'var(--color-primary)', bg: 'rgba(0, 255, 136, 0.06)' },
 };
 
 const LOCAL_STORAGE_KEY = 'v1k_achievements_list';
@@ -554,10 +556,12 @@ const Achievements = () => {
                       value={formData.rank}
                       onChange={(e) => setFormData({ ...formData, rank: e.target.value })}
                     >
+                      <option value="Hall of Fame">Hall of Fame</option>
                       <option value="1st">1st Place (Winner)</option>
                       <option value="2nd">2nd Place</option>
                       <option value="3rd">3rd Place</option>
                       <option value="Top 10">Top 10 Finish</option>
+                      <option value="Top 15">Top 15 Finish</option>
                     </select>
                   </div>
 

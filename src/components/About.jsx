@@ -1,26 +1,27 @@
 import { motion } from 'framer-motion';
-import { FaBriefcase, FaTrophy, FaBrain, FaCertificate, FaGithub } from 'react-icons/fa';
+import { FaBriefcase, FaTrophy, FaShieldAlt, FaCertificate, FaGithub } from 'react-icons/fa';
 import { GithubCalendar } from './ui/github-calendar';
 import { Surface } from './ui/surface';
 import './About.css';
 
 const stats = [
-  { icon: FaBriefcase, value: '3+', label: 'Internships', color: 'var(--color-primary)' },
-  { icon: FaTrophy, value: '7+', label: 'CTF Wins', color: 'var(--color-gold, #fbbf24)' },
-  { icon: FaBrain, value: '87%', label: 'ML Accuracy', color: 'var(--color-accent)' },
-  { icon: FaCertificate, value: '6', label: 'Certifications', color: 'var(--color-secondary)' },
+  { icon: FaBriefcase, value: '3', label: 'Internships', color: 'var(--color-primary)' },
+  { icon: FaTrophy, value: '7+', label: 'CTF Podiums', color: 'var(--color-gold, #fbbf24)' },
+  { icon: FaShieldAlt, value: 'Petpooja', label: 'Hall of Fame', color: 'var(--color-accent)' },
+  { icon: FaCertificate, value: '5', label: 'Certifications', color: 'var(--color-secondary)' },
 ];
 
 const terminalLines = [
   { prompt: true, text: 'whoami' },
   { prompt: false, text: 'Vigneshwaran S — Cybersecurity Enthusiast, Developer & CTF Player' },
   { prompt: true, text: 'cat about.txt' },
-  { prompt: false, text: 'I\'m a B.E. Computer Science student specializing in Cybersecurity at' },
-  { prompt: false, text: 'St. Joseph\'s College of Engineering, Chennai. Passionate about securing' },
-  { prompt: false, text: 'digital infrastructure, building intelligent detection systems, and' },
-  { prompt: false, text: 'competing in Capture the Flag competitions.' },
+  { prompt: false, text: 'Cybersecurity undergraduate at St. Joseph\'s College of Engineering with' },
+  { prompt: false, text: 'internship experience in secure app development & network security, and' },
+  { prompt: false, text: '7+ CTF podium finishes (incl. 1st at OWASP National CTF). Petpooja Hall' },
+  { prompt: false, text: 'of Fame recipient for a valid production security disclosure. Building' },
+  { prompt: false, text: 'applied security tools spanning network analysis & quantum threat detection.' },
   { prompt: true, text: 'ls skills/' },
-  { prompt: false, text: 'penetration-testing  web-security  network-security  python  java  ML' },
+  { prompt: false, text: 'web-security  pentesting  vuln-assessment  python  java  fastapi  qiskit' },
 ];
 
 const About = () => {
